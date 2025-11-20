@@ -71,6 +71,18 @@
             <resource>
                 <directory>maven-resources</directory>
             </resource>
+            <resource>
+                <directory>.</directory>
+                <includes>
+                    <include>package.json</include>
+                </includes>
+            </resource>
+            <resource>
+                <directory>../..</directory>
+                <includes>
+                    <include>pnpm-lock.yaml</include>
+                </includes>
+            </resource>
         </resources>
         <plugins>
             <plugin>
